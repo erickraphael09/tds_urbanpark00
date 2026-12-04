@@ -83,6 +83,56 @@ namespace frmUrbanPark.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_tela_2026_12_04_110259 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de tela 2026-12-04 110259", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_tela_2026_12_04_110422 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de tela 2026-12-04 110422", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_tela_2026_12_04_111332 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de tela 2026-12-04 111332", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_tela_2026_12_04_111617 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de tela 2026-12-04 111617", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Captura_de_tela_2026_12_04_113625 {
+            get {
+                object obj = ResourceManager.GetObject("Captura de tela 2026-12-04 113625", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap carIconVerde {
             get {
                 object obj = ResourceManager.GetObject("carIconVerde", resourceCulture);
